@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservar — Tunder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">T</div>
+    <div><div class="brand-title" data-i18n="brand">Tunder Passeios de Lancha</div></div>
+  </div>
+
+  <nav>
+    <a href="index.html#home" data-i18n="home_title">Passeios</a>
+    <a href="gallery.html" data-i18n="gallery_title">Galeria</a>
+    <a href="reserve.html" data-i18n="book_now">Reservar</a>
+    
+
+  </nav>
+
+  <select id="lang" class="lang-select">
+    <option value="pt">Português</option>
+    <option value="en">English</option>
+    <option value="es">Español</option>
+    <option value="zh">中文</option>
+    <option value="fr">Français</option>
+    <option value="de">Deutsch</option>
+    <option value="af">Afrikaans</option>
+  </select>
+</header>
+
+<main class="container">
+  <section class="section">
+    <h1 data-i18n="reserve_title">Reservar Passeio</h1>
+    <p class="small" data-i18n="whatsapp_note">Será direcionado ao WhatsApp para finalizar a reserva.</p>
+
+    <form id="reserveForm" style="margin-top:12px">
+      <div class="form-row">
+        <div style="flex:1">
+          <label data-i18n="name_label">Nome completo</label>
+          <input id="name" type="text" required placeholder="Seu nome" data-i18n-placeholder="name_label">
+        </div>
+        <div style="width:160px">
+          <label data-i18n="people_label">Número de pessoas</label>
+          <input id="people" type="number" min="1" value="2" required>
+        </div>
+      </div>
+
+      <div style="margin-top:10px" class="form-row">
+        <div>
+          <label data-i18n="time_label">Horário disponível</label>
+          <select id="time" required></select>
+        </div>
+        <div>
+          <label data-i18n="payment_label">Forma de pagamento</label>
+          <select id="payment" required>
+            <option value="credit" data-i18n="payment_credit">Crédito (+R$5,00)</option>
+            <option value="pix" data-i18n="payment_pix">Pix</option>
+            <option value="cash" data-i18n="payment_cash">Dinheiro</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="margin-top:12px" class="small">
+        <p data-i18n="price_per_person">Preço por pessoa: R$70,00</p>
+        <p data-i18n="preservation_fee">Taxa de preservação por pessoa: R$10,00</p>
+      </div>
+
+      <div style="margin-top:12px;display:flex;gap:12px;align-items:center">
+        <div><strong data-i18n="total_label">Total</strong>: <span id="total">R$ 0,00</span></div>
+        <button type="submit" class="btn" data-i18n="submit_btn">Enviar reserva por WhatsApp</button>
+      </div>
+
+      <p class="small" style="margin-top:8px" data-i18n="84991694313">Substitua o número WhatsApp no código pelo seu.</p>
+    </form>
+  </section>
+  
+
+  <section class="section" style="margin-top:12px">
+    <h4 data-i18n="routes_title">Rotas</h4>
+    <p data-i18n="routes_text">Bar molhado, banco de areia para fotos, banho de agila, atrações da garça azul e caranguejos goiamus.</p>
+    <p class="small" data-i18n="location">Localização: Praia de Tibau do Sul — Passeios realizados na Lagoa de Guaraíras.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
